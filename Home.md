@@ -39,7 +39,7 @@
 </body>
 </html>
 
-
+'
 function makeGrid() {
 
 $( "#pixelCanvas" ).find("tr").remove(); // reset table
@@ -66,4 +66,4 @@ $(document).submit("#sizePicker", function() {
 $(document).on( 'click', 'td', function() {
   const selectedColor = $( '#colorPicker' ).val();
   $(this).css('background-color', selectedColor);
-})
+})'
